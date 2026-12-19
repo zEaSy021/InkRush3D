@@ -4,7 +4,7 @@
 
 La malla y textura base proceden de [Low Poly Goth Elf](https://sketchfab.com/3d-models/low-poly-goth-elf-afee558d184d4b97b3ac5dadf1dc2d24), de **Vault Models**. También está disponible en [Vault 3D](https://vault3d.app/market/05fde588-ca81-543b-9d16-528aa8a12728). Su autor indica que utilizó generación 3D con IA y edición posterior.
 
-El original y la adaptación de Ink Rush 3D se distribuyen bajo [Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es). Este aviso abarca **NovaNoir.glb**, **source/NovaNoir.blend** y la representación del personaje en las capturas.
+El original y la adaptación de Ink Rush 3D se distribuyen bajo [Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es). Este aviso abarca **NovaNoir.glb**, **source/NovaNoir.blend** y la representación del personaje en las capturas y la [animación ASCII](docs/ink-rush.gif), creada a partir de su ciclo de carrera en Godot.
 
 La adaptación incluye cambios de escala y orientación, esqueleto, pesos de vértices, controles de movimiento secundario, peinados, accesorios, ropa, calzado y materiales. Las animaciones y el sombreado se ejecutan en Godot. Vault Models no patrocina este proyecto.
 

@@ -1,5 +1,7 @@
 # Ink Rush 3D
 
+![Ink Rush en ASCII. Nova Noir corre por Distrito 07 al atardecer](docs/ink-rush.gif)
+
 Corre con Nova Noir por Distrito 07, esquiva las sierras de Forja Solar y atraviesa Mar de Nubes en vuelo. Cada portal cambia el recorrido y la música. Las monedas de cada carrera sirven para mejorar los potenciadores y combinar peinados, chaquetas, pantalones y zapatillas.
 
 ![Los cinco conjuntos de Nova Noir](docs/Conjuntos.png)
